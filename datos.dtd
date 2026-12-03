@@ -1,0 +1,11 @@
+<!ELEMENT catalogo (juego+)>
+<!ELEMENT juego (titulo, plataforma, genero, clasificacion, stock, precio, descripcion)>
+<!ATTLIST juego id ID #REQUIRED>
+<!ELEMENT titulo (#PCDATA)>
+<!ELEMENT plataforma (#PCDATA)>
+<!ELEMENT genero (#PCDATA)>
+<!ELEMENT clasificacion (#PCDATA)>
+<!ELEMENT stock (#PCDATA)>
+<!ELEMENT precio (#PCDATA)>
+<!ATTLIST precio moneda CDATA #REQUIRED>
+<!ELEMENT descripcion (#PCDATA)>

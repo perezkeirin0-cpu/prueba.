@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Catálogo - GameKM</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="sidebar">
+<div class="sidebar-top">
+<a class="logo" href="index.html">Game<span>KM</span></a>
+<button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+</div>
+<nav id="menu" aria-label="Principal"><a href="index.html">Inicio</a><a href="about.html">Nosotros</a><a href="catalog.html" aria-current="page">Catálogo</a><a href="contact.html">Contacto</a></nav>
+<p class="side-note">Videojuegos y accesorios</p>
+</header>
+<div class="page">
+<main id="contenido">
+<section>
+<h1>Catálogo</h1>
+<p>Los datos de esta página se cargan desde <code>datos.xml</code> y se transforman en HTML con la hoja <code>catalog.xsl</code>.</p>
+<div id="catalogo" aria-live="polite"><p class="aviso">Cargando catálogo…</p></div>
+<noscript><p class="aviso">Para ver el catálogo se necesita activar JavaScript.</p></noscript>
+</section>
+</main>
+<footer class="footer">
+<p>GameKM · Proyecto académico de HTML5, CSS, XML y XSLT · 2026</p>
+</footer>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/xslt-polyfill@1.0.23/xslt-polyfill.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

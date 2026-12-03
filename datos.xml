@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="catalog.xsl"?>
+<!DOCTYPE catalogo SYSTEM "datos.dtd">
+<catalogo>
+  <juego id="j1">
+    <titulo>Neon Racer X</titulo>
+    <plataforma>PC</plataforma>
+    <genero>Carreras</genero>
+    <clasificacion>E</clasificacion>
+    <stock>25</stock>
+    <precio moneda="USD">39.99</precio>
+    <descripcion>Carreras arcade a toda velocidad en ciudades futuristas.</descripcion>
+  </juego>
+  <juego id="j2">
+    <titulo>Dragon's Oath</titulo>
+    <plataforma>PlayStation</plataforma>
+    <genero>RPG</genero>
+    <clasificacion>T</clasificacion>
+    <stock>18</stock>
+    <precio moneda="USD">59.99</precio>
+    <descripcion>Aventura de rol épica con mundo abierto y combate táctico.</descripcion>
+  </juego>
+  <juego id="j3">
+    <titulo>Orbital Siege</titulo>
+    <plataforma>Xbox</plataforma>
+    <genero>Shooter</genero>
+    <clasificacion>M</clasificacion>
+    <stock>12</stock>
+    <precio moneda="USD">54.50</precio>
+    <descripcion>Shooter cooperativo en estaciones espaciales.</descripcion>
+  </juego>
+  <juego id="j4">
+    <titulo>Pixel Farm Friends</titulo>
+    <plataforma>Nintendo</plataforma>
+    <genero>Simulación</genero>
+    <clasificacion>E</clasificacion>
+    <stock>40</stock>
+    <precio moneda="USD">29.90</precio>
+    <descripcion>Cultiva, explora y haz amigos en un pueblo encantador.</descripcion>
+  </juego>
+  <juego id="j5">
+    <titulo>Iron Legion</titulo>
+    <plataforma>PC</plataforma>
+    <genero>Estrategia</genero>
+    <clasificacion>T</clasificacion>
+    <stock>20</stock>
+    <precio moneda="USD">44.00</precio>
+    <descripcion>Estrategia en tiempo real con campañas y multijugador.</descripcion>
+  </juego>
+  <juego id="j6">
+    <titulo>Shadow Courier</titulo>
+    <plataforma>PlayStation</plataforma>
+    <genero>Sigilo</genero>
+    <clasificacion>M</clasificacion>
+    <stock>15</stock>
+    <precio moneda="USD">49.75</precio>
+    <descripcion>Sigilo y acción en una metrópoli sin ley.</descripcion>
+  </juego>
+</catalogo>

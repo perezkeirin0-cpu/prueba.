@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contacto - GameKM</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="sidebar">
+<div class="sidebar-top">
+<a class="logo" href="index.html">Game<span>KM</span></a>
+<button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+</div>
+<nav id="menu" aria-label="Principal"><a href="index.html">Inicio</a><a href="about.html">Nosotros</a><a href="catalog.html">Catálogo</a><a href="contact.html" aria-current="page">Contacto</a></nav>
+<p class="side-note">Videojuegos y accesorios</p>
+</header>
+<div class="page">
+<main id="contenido">
+<section>
+<h1>Contacto</h1>
+<div class="cols cols-form">
+<form id="form-contacto" novalidate>
+<h2>Envíanos un mensaje</h2>
+<div class="campo"><label for="nombre">Nombre</label>
+<input id="nombre" name="nombre" type="text" required minlength="3" autocomplete="name">
+<span class="error" id="e-nombre" role="alert"></span></div>
+<div class="campo"><label for="email">Correo electrónico</label>
+<input id="email" name="email" type="email" required autocomplete="email">
+<span class="error" id="e-email" role="alert"></span></div>
+<div class="campo"><label for="asunto">Asunto</label>
+<select id="asunto" name="asunto" required>
+<option value="">Selecciona una opción</option><option>Consulta de un juego</option><option>Pedido</option><option>Garantía</option><option>Otro</option></select>
+<span class="error" id="e-asunto" role="alert"></span></div>
+<div class="campo"><label for="mensaje">Mensaje (mínimo 10 caracteres)</label>
+<textarea id="mensaje" name="mensaje" rows="5" required minlength="10"></textarea>
+<span class="error" id="e-mensaje" role="alert"></span></div>
+<div class="campo check"><input id="acepto" name="acepto" type="checkbox" required>
+<label for="acepto">Acepto que usen mis datos para responderme</label>
+<span class="error" id="e-acepto" role="alert"></span></div>
+<button class="btn" type="submit">Enviar</button>
+<p id="ok" class="ok" role="status"></p>
+</form>
+<aside class="box">
+<h2>Datos de contacto</h2>
+<address>
+Correo: contacto@gamekm.example<br>
+Atención: lunes a sábado, de 9:00 a 18:00
+</address>
+</aside>
+</div>
+</section>
+</main>
+<footer class="footer">
+<p>GameKM · Proyecto académico de HTML5, CSS, XML y XSLT · 2026</p>
+</footer>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
